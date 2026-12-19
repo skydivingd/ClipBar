@@ -1,0 +1,11 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/FloatBar",
+    "pages/LargeTypeView",
+    "pages/TrayPanel",
+    "pages/UnitConvView",
+    "pages/PickView",
+    "pages/ToastView"
+  ]
+}

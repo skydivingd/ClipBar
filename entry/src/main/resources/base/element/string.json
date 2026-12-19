@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "ClipBar 划词工具条"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "ClipBar 主模块"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "ClipBar"
+    },
+    {
+      "name": "reason_pasteboard",
+      "value": "读取你刚复制的文本，用于弹出划词工具条"
+    },
+    {
+      "name": "reason_float_window",
+      "value": "在其他应用界面之上显示划词工具条"
+    },
+    {
+      "name": "reason_background",
+      "value": "关闭主窗口后保持剪贴板监听驻留"
+    },
+    {
+      "name": "reason_calendar",
+      "value": "将复制内容添加到日历日程"
+    }
+  ]
+}
